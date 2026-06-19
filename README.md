@@ -115,6 +115,10 @@ Enter task title: Build Dashboard
 Assign employee id: 1
 
 Task created successfully
+
+4. Update Task 
+
+5. Delete Task
 ```
 
 ## Learning Outcomes
