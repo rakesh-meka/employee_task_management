@@ -100,13 +100,13 @@ python main.py
 
 Enter employee name: Rakesh
 
-Enter department: AIML
+Enter department: Analytics
 
 Employee added successfully
 
 2. View Employees
 
-ID:1 | Name:Rakesh | Department:AIML
+ID:1 | Name:Rakesh | Department: Analytics
 
 3. Add Task
 
